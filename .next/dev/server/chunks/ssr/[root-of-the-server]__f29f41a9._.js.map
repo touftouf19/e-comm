@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 22, "column": 0}, "map": {"version":3,"sources":["file:///Users/hamaniyounes/Desktop/website/ecomerceWebsite/app/%28auth%29/%28dashboard%29/dashboard/staffs/page.tsx"],"sourcesContent":["import { getServerSession } from \"next-auth\"\nimport { authOptions } from \"@/lib/auth\"\nimport StaffsClient from \"@/components/staffs/StaffsClient\"\n\nexport const dynamic = \"force-dynamic\"\n\nexport default async function StaffsPage() {\n  const session = await getServerSession(authOptions)\n  if (!session?.user?.tenantId) {\n    return <div className=\"p-6\">Unauthorized</div>\n  }\n  if (session.user.role === \"TENANT_USER\") {\n    return <div className=\"p-6\">Forbidden</div>\n  }\n\n  return <StaffsClient />\n}\n"],"names":[],"mappings":";;;;;;;AAAA;AACA;;;;;;;;;;AAGO,MAAM,UAAU;AAER,eAAe;IAC5B,MAAM,UAAU,MAAM,IAAA,kMAAgB,EAAC,mKAAW;IAClD,IAAI,CAAC,SAAS,MAAM,UAAU;QAC5B,qBAAO,uRAAC;YAAI,WAAU;sBAAM;;;;;;IAC9B;IACA,IAAI,QAAQ,IAAI,CAAC,IAAI,KAAK,eAAe;QACvC,qBAAO,uRAAC;YAAI,WAAU;sBAAM;;;;;;IAC9B;IAEA,qBAAO,uRAAC;;;;;AACV"}}]
-}
