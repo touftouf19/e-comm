@@ -1,0 +1,12 @@
+{
+  "pages": {
+    "/_app": []
+  },
+  "devFiles": [],
+  "polyfillFiles": [],
+  "lowPriorityFiles": [
+    "static/HKimlt525UT55rpFvAkjy/_ssgManifest.js",
+    "static/HKimlt525UT55rpFvAkjy/_buildManifest.js"
+  ],
+  "rootMainFiles": []
+}

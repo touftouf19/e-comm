@@ -1,0 +1,10 @@
+var R=require("../../../chunks/[turbopack]_runtime.js")("server/app/api/staffs/route.js")
+R.c("server/chunks/6cb9e_next_b147fb77._.js")
+R.c("server/chunks/6cb9e_next-auth_e43a5cf6._.js")
+R.c("server/chunks/6cb9e_openid-client_58ec7045._.js")
+R.c("server/chunks/6cb9e_jose_dist_node_cjs_bee9bb9c._.js")
+R.c("server/chunks/[root-of-the-server]__7f135422._.js")
+R.c("server/chunks/[root-of-the-server]__62cba4d4._.js")
+R.c("server/chunks/47011_ecomerceWebsite__next-internal_server_app_api_staffs_route_actions_eda631e8.js")
+R.m("[project]/Desktop/website/ecomerceWebsite/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/Desktop/website/ecomerceWebsite/app/api/staffs/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/Desktop/website/ecomerceWebsite/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/Desktop/website/ecomerceWebsite/app/api/staffs/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports
