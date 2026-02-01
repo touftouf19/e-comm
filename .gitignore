@@ -1,5 +1,13 @@
-node_modules
-# Keep environment variables out of version control
-.env
+# Node / Next
+node_modules/
+.next/
+dist/
+build/
 
-/generated/prisma
+# Env
+.env
+.env.*
+prisma/*.db
+
+# OS
+.DS_Store
